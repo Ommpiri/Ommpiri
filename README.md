@@ -1,18 +1,35 @@
-# Omm Atrayu Piri
+![Omm Atrayu Piri — AI systems, full-stack engineering and embedded systems](./profile-identity.svg)
 
-![Coral and teal routes across a dark coordinate grid](./profile-banner.svg)
+<p align="center">
+  <a href="https://okpython.vercel.app/"><strong>TRY OKPYTHON ↗</strong></a> ·
+  <a href="https://github.com/Ommpiri/portfolio_v2">PORTFOLIO</a> ·
+  <a href="https://www.linkedin.com/in/aomm">LINKEDIN</a> ·
+  <a href="mailto:ommpiri21@gmail.com">EMAIL</a>
+</p>
+
+[About](#who-i-am) · [Project map](#project-map) · [Projects](#selected-projects) · [Activity](#activity) · [Toolkit](#toolkit)
+
+## Who I am
 
 **I build AI systems that help people make decisions and learn by doing.**
 
-B.Tech CSE (AI & ML) at Lovely Professional University, class of 2029 · Co-founder of OS LAB
+I’m a B.Tech CSE (AI & ML) student at Lovely Professional University, class of 2029, and co-founder of OS LAB. My projects span evacuation planning, browser-based Python education, and dashboards that connect to hardware.
 
-[**Try okpython ↗**](https://okpython.vercel.app/) · [Featured work](#featured-work) · [Toolkit](#toolkit) · [Connect](#connect)
+| Focus | Current direction |
+| :-- | :-- |
+| Building | Agent orchestration, decision-support tools, and full-stack products |
+| Learning | ML fundamentals, data structures, and system design |
+| Open to | AI/ML collaborations, research internships, and embedded projects |
 
-## Featured work
+## Project map
+
+![Three paths through my work. AI and optimization connects to CallForRescue. Learning tools connects to okpython. Embedded and IoT connects to RADAR.IDS.](./profile-project-map.svg)
+
+## Selected projects
 
 ### CallForRescue · Time-to-Safety V3.0
 
-A collaborative hackathon prototype for evacuation planning. It combines Gemini-assisted reasoning, time-dependent graph routing, capacity-constrained shelter allocation, and an independent safety check. The prototype has separate interfaces for command teams, field responders, and citizens.
+A collaborative hackathon prototype for evacuation planning. It combines Gemini-assisted reasoning, time-dependent graph routing, capacity-constrained shelter allocation, and an independent safety check. Command teams, field responders, and citizens each have a dedicated interface.
 
 | Controlled synthetic benchmark | Implemented baseline | CallForRescue |
 | :-- | --: | --: |
@@ -21,20 +38,22 @@ A collaborative hackathon prototype for evacuation planning. It combines Gemini-
 
 *These figures measure feasible assignments in a simulation against the implemented baseline.*
 
-`Python` · `FastAPI` · `NetworkX` · `Gemini` · `React` · `MapLibre`
+**Stack** · Python, FastAPI, NetworkX, Gemini, React, MapLibre
 
 ### [okpython ↗](https://okpython.vercel.app/)
 
-Learn Python by running it in the browser. okpython combines a structured curriculum with coding challenges, quizzes, and **Pydude**, an AI tutor. Pyodide runs Python in-page, so learners can get started without installing a local runtime.
+Learn Python by running it in the browser. okpython combines structured lessons, coding challenges, quizzes, and **Pydude**, an AI tutor. Python runs in-page through Pyodide.
 
-`Next.js` · `TypeScript` · `Pyodide`
+**Stack** · Next.js, TypeScript, Pyodide
 
 ### More to explore
 
-- **[RADAR.IDS](https://github.com/Ommpiri/radar-iot-dashboard)** — A real-time dashboard for radar detections, hardware connectivity, and gate control.
-- **[Vasooli Tracker](https://github.com/Ommpiri/tracker)** — A market watchlist that compares snapshots and explains why a change might deserve a closer look.
-- **[Spatial portfolio](https://github.com/Ommpiri/portfolio_v2)** — An interactive 3D developer portfolio built with React and Three.js.
-- **[OS LAB](https://github.com/Ommpiri/Oslab)** — The site for the software and AI automation studio I co-founded.
+| Project | What it does |
+| :-- | :-- |
+| [RADAR.IDS](https://github.com/Ommpiri/radar-iot-dashboard) | Real-time radar detections, hardware connectivity, and gate control |
+| [Vasooli Tracker](https://github.com/Ommpiri/tracker) | Compares market snapshots and explains why a change might deserve attention |
+| [Spatial portfolio](https://github.com/Ommpiri/portfolio_v2) | Interactive 3D developer portfolio built with React and Three.js |
+| [OS LAB](https://github.com/Ommpiri/Oslab) | Site for the software and AI automation studio I co-founded |
 
 <details>
 <summary>More builds and concepts</summary>
@@ -47,6 +66,12 @@ Learn Python by running it in the browser. okpython combines a structured curric
 
 </details>
 
+## Activity
+
+[![GitHub contribution calendar for Ommpiri](https://ghchart.rshah.org/769f84/Ommpiri)](https://github.com/Ommpiri#contribution-activity)
+
+[View contribution activity ↗](https://github.com/Ommpiri#contribution-activity)
+
 ## Toolkit
 
 | Area | What I work with |
@@ -55,10 +80,8 @@ Learn Python by running it in the browser. okpython combines a structured curric
 | Web and data | TypeScript, React, Next.js, FastAPI, SQLite, PostgreSQL |
 | Hardware and spatial interfaces | C/C++, ESP32, MQTT, WebSockets, Three.js |
 
-I’m studying ML fundamentals, data structures, and system design. I’m especially interested in reliable agent orchestration, graph optimization, and where a person should stay in the loop.
-
 ## Connect
 
-I’m open to AI/ML collaborations, research internships, and embedded systems projects. I’d also like to meet people working on AI tutoring and scaling browser-based learning platforms.
+I’d like to meet people working on AI tutoring, reliable agent orchestration, and scaling browser-based learning platforms.
 
-[Email](mailto:ommpiri21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aomm) · [GitHub activity](https://github.com/Ommpiri#contribution-activity)
+[Email](mailto:ommpiri21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aomm)
