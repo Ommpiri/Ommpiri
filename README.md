@@ -63,7 +63,7 @@ Learn Python by running it in the browser. okpython combines structured lessons,
 ![04 — Telemetry](./profile-mono-activity.svg)
 
 <p align="center">
-  <a href="https://github.com/Ommpiri#contribution-activity"><img src="https://contribkit.app/user/Ommpiri.svg?palette=github&amp;shape=square&amp;background=%230d1117" width="95%" alt="Public GitHub contribution calendar for Ommpiri. Brighter green squares indicate more contributions." /></a>
+  <a href="https://github.com/Ommpiri#contribution-activity"><img src="https://gh-heat.anishroy.com/api/Ommpiri/svg?darkMode=true&amp;colors=242424,565656,8d8d8d,bcbcbc,f4f4f4&amp;bg=0d1117&amp;textColor=d0d0d0&amp;font=monospace&amp;radius=1" width="95%" alt="Public GitHub contribution calendar for Ommpiri. Brighter squares indicate more contributions." /></a>
 </p>
 
 <a name="the-route"></a>
