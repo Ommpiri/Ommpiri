@@ -31,7 +31,6 @@ Learn Python by running it in the browser. okpython combines a structured curric
 
 ### More to explore
 
-- **[PDF Assistant RAG](https://github.com/Ommpiri/PDF-Assistant-RAG)** — Ask questions about uploaded PDFs. A document AI project exploring retrieval-augmented generation.
 - **[RADAR.IDS](https://github.com/Ommpiri/radar-iot-dashboard)** — A real-time dashboard for radar detections, hardware connectivity, and gate control.
 - **[Vasooli Tracker](https://github.com/Ommpiri/tracker)** — A market watchlist that compares snapshots and explains why a change might deserve a closer look.
 - **[Spatial portfolio](https://github.com/Ommpiri/portfolio_v2)** — An interactive 3D developer portfolio built with React and Three.js.
