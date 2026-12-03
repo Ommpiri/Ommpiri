@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="title description">
+  <title id="title">Omm Atrayu Piri</title>
+  <desc id="description">AI systems, full-stack engineering, and embedded systems. GitHub handle Ommpiri.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#1c201d"/><stop offset="1" stop-color="#101513"/></linearGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#bee3c7" stroke-opacity=".10"/></pattern>
+    <mask id="fade"><linearGradient id="grid-fade"><stop stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient><rect x="590" width="370" height="250" fill="url(#grid-fade)"/></mask>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="14" fill="url(#panel)" stroke="#435047" stroke-width="2"/>
+  <rect x="590" width="335" height="250" fill="url(#grid)" mask="url(#fade)"/>
+  <path d="M45 55H915M45 209H915" stroke="#58635b" stroke-opacity=".8"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <circle cx="52" cy="34" r="4" fill="#a9d5b3"/>
+    <text x="68" y="40" fill="#b9cbbd" font-size="15" font-weight="700" letter-spacing="2">@OMMPIRI</text>
+    <text x="45" y="132" fill="#f5f1e8" font-size="65" font-weight="700" letter-spacing="-3">Omm Atrayu Piri</text>
+    <text x="48" y="179" fill="#e9aa87" font-size="20">AI systems / full-stack / embedded</text>
+    <text x="48" y="234" fill="#b9cbbd" font-size="15" letter-spacing="1">COMPUTER SCIENCE &amp; ENGINEERING · LPU ’29</text>
+  </g>
+  <g transform="translate(819 133)" fill="none">
+    <circle r="58" stroke="#61756a" stroke-dasharray="1 5"/>
+    <circle r="43" stroke="#647a6b"/>
+    <circle r="29" stroke="#43594a"/>
+    <path d="M-69 0H69M0-69V69" stroke="#647a6b" stroke-opacity=".52"/>
+    <path d="M0 0L40-42" stroke="#a9d5b3" stroke-width="2"/>
+    <circle r="5" fill="#e9aa87"/>
+    <circle cx="40" cy="-42" r="4" fill="#a9d5b3"/>
+  </g>
+</svg>
