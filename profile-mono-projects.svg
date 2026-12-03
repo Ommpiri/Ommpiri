@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="74" viewBox="0 0 1000 74" role="img" aria-labelledby="title desc">
+<title id="title">03 — PROJECTS</title>
+<desc id="desc">PROJECTS</desc>
+<rect width="1000" height="74" fill="#0d1117"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+<text x="48" y="60" fill="#f1f1f1" font-size="48" font-weight="500" letter-spacing="-2" text-anchor="start">03</text>
+<text x="129" y="49" fill="#f1f1f1" font-size="13" font-weight="700" letter-spacing="5" text-anchor="start">PROJECTS</text>
+<path d="M280 44H827" stroke="#86888b" stroke-width="1.35"/>
+<text x="952" y="49" fill="#f1f1f1" font-size="11" font-weight="700" letter-spacing="1" text-anchor="end">~/03-projects</text>
+</g>
+</svg>
