@@ -1,27 +1,65 @@
-# 💫 About Me:
-🔭 I'm currently working on **okpython** (okpython.vercel.app) — a dark-themed interactive Python learning platform with gated sequential courses, live coding challenges, quizzes, and an AI tutor called Pydude, built with Next.js, TypeScript, and Pyodide<br><br>👯 I'm looking to collaborate on **AI/ML tools, IoT/embedded systems (ESP32-based projects), and full-stack products**<br><br>🤝 I'm looking for help with **scaling okpython's infra and refining AI tutor prompt design**<br><br>🌱 I'm currently learning **AI/ML fundamentals as I prep for an MS abroad (targeting CMU, UMass, TU Munich, ETH Zurich, KTH)**<br><br>💬 Ask me about **React/Next.js, Python, ESP32/IoT builds, or how I integrate LLMs into real products**<br>
+# Omm Atrayu Piri
 
+![Coral and teal routes across a dark coordinate grid](./profile-banner.svg)
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/storm_izumi) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@ommpiri) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Omm Atrayu Piri) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/ommpiri21) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ommpiri21@gmail.com) 
+**I build AI systems that help people make decisions and learn by doing.**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ommpiri&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ommpiri&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ommpiri&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+B.Tech CSE (AI & ML) at Lovely Professional University, class of 2029 · Co-founder of OS LAB
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ommpiri&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[**Try okpython ↗**](https://okpython.vercel.app/) · [Featured work](#featured-work) · [Toolkit](#toolkit) · [Connect](#connect)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Featured work
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ommpiri&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### CallForRescue · Time-to-Safety V3.0
 
----
-[![](https://komarev.com/ghpvc/?username=Ommpiri&icon=0&color=0)](https://visitcount.itsvg.in)
+A collaborative hackathon prototype for evacuation planning. It combines Gemini-assisted reasoning, time-dependent graph routing, capacity-constrained shelter allocation, and an independent safety check. The prototype has separate interfaces for command teams, field responders, and citizens.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Controlled synthetic benchmark | Implemented baseline | CallForRescue |
+| :-- | --: | --: |
+| Feasible evacuation assignments | 4,500 | **10,700** |
+| Feasible assignment rate | 36% | **85.6%** |
+
+*These figures measure feasible assignments in a simulation against the implemented baseline.*
+
+`Python` · `FastAPI` · `NetworkX` · `Gemini` · `React` · `MapLibre`
+
+### [okpython ↗](https://okpython.vercel.app/)
+
+Learn Python by running it in the browser. okpython combines a structured curriculum with coding challenges, quizzes, and **Pydude**, an AI tutor. Pyodide runs Python in-page, so learners can get started without installing a local runtime.
+
+`Next.js` · `TypeScript` · `Pyodide`
+
+### More to explore
+
+- **[PDF Assistant RAG](https://github.com/Ommpiri/PDF-Assistant-RAG)** — Ask questions about uploaded PDFs. A document AI project exploring retrieval-augmented generation.
+- **[RADAR.IDS](https://github.com/Ommpiri/radar-iot-dashboard)** — A real-time dashboard for radar detections, hardware connectivity, and gate control.
+- **[Vasooli Tracker](https://github.com/Ommpiri/tracker)** — A market watchlist that compares snapshots and explains why a change might deserve a closer look.
+- **[Spatial portfolio](https://github.com/Ommpiri/portfolio_v2)** — An interactive 3D developer portfolio built with React and Three.js.
+- **[OS LAB](https://github.com/Ommpiri/Oslab)** — The site for the software and AI automation studio I co-founded.
+
+<details>
+<summary>More builds and concepts</summary>
+
+- **Know Your Health** explores explainable risk assessments. **The Self-Healing Lecture** explores AI-assisted feedback, quizzes, and targeted explanations. **SETU** is a concept for offline-first field workflows.
+- **[Tenderpaws](https://github.com/Ommpiri/tenderpaws)** is an interactive veterinary clinic demo. **[Ambika Agency](https://github.com/Ommpiri/ambikaagency)** is a mobile-first business site.
+- **[Hacktoberfest Meetup Phagwara](https://github.com/Ommpiri/hacktoberfest-meetup-phagwara)** is a community contribution hub.
+
+[Browse all repositories ↗](https://github.com/Ommpiri?tab=repositories)
+
+</details>
+
+## Toolkit
+
+| Area | What I work with |
+| :-- | :-- |
+| AI and optimization | Python, Gemini, RAG, agent orchestration, scikit-learn, NetworkX |
+| Web and data | TypeScript, React, Next.js, FastAPI, SQLite, PostgreSQL |
+| Hardware and spatial interfaces | C/C++, ESP32, MQTT, WebSockets, Three.js |
+
+I’m studying ML fundamentals, data structures, and system design. I’m especially interested in reliable agent orchestration, graph optimization, and where a person should stay in the loop.
+
+## Connect
+
+I’m open to AI/ML collaborations, research internships, and embedded systems projects. I’d also like to meet people working on AI tutoring and scaling browser-based learning platforms.
+
+[Email](mailto:ommpiri21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aomm) · [GitHub activity](https://github.com/Ommpiri#contribution-activity)
