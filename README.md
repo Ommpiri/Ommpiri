@@ -1,3 +1,9 @@
+
+
+Uploading Video Project 3.mp4…
+
+
+
 ![Omm Atrayu Piri — AI systems and full-stack engineering. Focus on agent orchestration, graph optimization, and embedded systems. Lovely Professional University, class of 2029.](./profile-mono-header.svg)
 
 <p align="center">
