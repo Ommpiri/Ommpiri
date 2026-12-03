@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Three paths through my work</title>
+  <desc id="map-desc">AI and optimization leads to CallForRescue. Learning tools leads to okpython. Embedded and IoT leads to RADAR.IDS.</desc>
+  <defs>
+    <pattern id="dot-grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9fb1a4" fill-opacity=".2"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="384" rx="14" fill="#131916" stroke="#435047" stroke-width="2"/>
+  <rect x="15" y="15" width="930" height="356" rx="10" fill="url(#dot-grid)"/>
+  <g fill="none" stroke-width="2">
+    <path d="M409 103H477L524 89H557" stroke="#e9aa87"/>
+    <path d="M409 193H557" stroke="#a9d5b3"/>
+    <path d="M409 283H477L524 297H557" stroke="#a4bfcf"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <g fill="#191f1c" stroke="#435047" stroke-width="2">
+      <rect x="37" y="61" width="372" height="84" rx="9"/><rect x="557" y="47" width="365" height="84" rx="9"/>
+      <rect x="37" y="151" width="372" height="84" rx="9"/><rect x="557" y="151" width="365" height="84" rx="9"/>
+      <rect x="37" y="241" width="372" height="84" rx="9"/><rect x="557" y="255" width="365" height="84" rx="9"/>
+    </g>
+    <g font-size="19" font-weight="700" letter-spacing="1">
+      <text x="62" y="110" fill="#e9aa87">AI + OPTIMIZATION</text>
+      <text x="62" y="200" fill="#a9d5b3">LEARNING TOOLS</text>
+      <text x="62" y="290" fill="#a4bfcf">EMBEDDED + IoT</text>
+    </g>
+    <g fill="#f5f1e8" font-size="24" font-weight="700">
+      <text x="585" y="85">CallForRescue</text><text x="585" y="189">okpython</text><text x="585" y="293">RADAR.IDS</text>
+    </g>
+    <g fill="#b9cbbd" font-size="16">
+      <text x="585" y="108">Evacuation planning</text><text x="585" y="212">Python in the browser</text><text x="585" y="316">Real-time radar dashboard</text>
+    </g>
+  </g>
+  <g stroke="#131916" stroke-width="2">
+    <circle cx="409" cy="103" r="5" fill="#e9aa87"/><circle cx="557" cy="89" r="5" fill="#e9aa87"/>
+    <circle cx="409" cy="193" r="5" fill="#a9d5b3"/><circle cx="557" cy="193" r="5" fill="#a9d5b3"/>
+    <circle cx="409" cy="283" r="5" fill="#a4bfcf"/><circle cx="557" cy="297" r="5" fill="#a4bfcf"/>
+  </g>
+</svg>
