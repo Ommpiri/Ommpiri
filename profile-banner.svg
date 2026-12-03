@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-labelledby="title">
+  <title id="title">Coral and teal routes across a dark coordinate grid</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#1c131f"/><stop offset="1" stop-color="#101d26"/></linearGradient>
+    <linearGradient id="route"><stop stop-color="#bd596e"/><stop offset=".55" stop-color="#ff927c"/><stop offset="1" stop-color="#ffd2a8"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#8291a9" stroke-opacity=".17"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="226" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="228" fill="url(#background)"/>
+    <rect width="960" height="228" fill="url(#grid)"/>
+    <g fill="none" stroke="#93a4b7" stroke-opacity=".24">
+      <circle cx="736" cy="114" r="42"/><circle cx="736" cy="114" r="78"/><circle cx="736" cy="114" r="114"/><circle cx="736" cy="114" r="150"/><circle cx="736" cy="114" r="186"/>
+      <path d="M736 0v228M550 114h372"/>
+    </g>
+    <path d="M-40 190H128l80-54h122l61-52h118l81 57h81l65-27h85l72-46h103" fill="none" stroke="#ff806c" stroke-width="14" opacity=".13"/>
+    <path d="M-40 190H128l80-54h122l61-52h118l81 57h81l65-27h85l72-46h103" fill="none" stroke="url(#route)" stroke-width="3"/>
+    <path d="M40 46h102l66 90 91 60h99l111-112 83-45h82l62 75 84 68h100" fill="none" stroke="#63d5c2" stroke-opacity=".72" stroke-width="2"/>
+    <path d="M80 98h90l38 38m122 0 83 30h70l107-25m84-102 46-27h108" fill="none" stroke="#a1b1c5" stroke-opacity=".52" stroke-dasharray="3 6"/>
+    <g fill="#152029" stroke="#7edcca" stroke-width="2">
+      <circle cx="142" cy="46" r="5"/><circle cx="299" cy="196" r="5"/><circle cx="398" cy="196" r="5"/><circle cx="592" cy="39" r="5"/><circle cx="674" cy="39" r="5"/><circle cx="820" cy="182" r="5"/>
+    </g>
+    <g fill="#1d1822" stroke="#ffa88d" stroke-width="2">
+      <circle cx="128" cy="190" r="5"/><circle cx="208" cy="136" r="7"/><circle cx="330" cy="136" r="5"/><circle cx="391" cy="84" r="5"/><circle cx="509" cy="84" r="7"/><circle cx="590" cy="141" r="5"/><circle cx="821" cy="114" r="5"/><circle cx="893" cy="68" r="5"/>
+    </g>
+    <circle cx="736" cy="114" r="21" fill="#ff927c" opacity=".19"/><circle cx="736" cy="114" r="13" fill="#191922" stroke="#ffb590" stroke-width="2"/><circle cx="736" cy="114" r="5" fill="#ffccac"/>
+  </g>
+  <rect x="1" y="1" width="958" height="226" rx="16" fill="none" stroke="#495364"/>
+</svg>
