@@ -2,7 +2,7 @@
 
 
 
-![Profile animation](https://raw.githubusercontent.com/Ommpiri/Ommpiri/main/profile-animation.gif)
+![Profile animation](https://raw.githubusercontent.com/Ommpiri/Ommpiri/main/profile-animation-cropped.gif)
 
 
 
